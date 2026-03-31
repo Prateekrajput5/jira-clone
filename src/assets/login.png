@@ -1,0 +1,8 @@
+{/* RIGHT SIDE */}
+<div className="w-1/2 bg-purple-400 flex items-center justify-center">
+  <img
+    src={loginImg}
+    alt="illustration"
+    className="w-[80%] max-w-md"
+  />
+</div>

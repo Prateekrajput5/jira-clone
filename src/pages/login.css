@@ -1,0 +1,72 @@
+/* Custom precise CSS for the specific Dribbble Login design */
+
+.floating-input {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.floating-input input {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #2a2a2a;
+  border-radius: 16px;
+  padding: 18px 20px;
+  color: white;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+.floating-input input:focus {
+  border-color: #555;
+  box-shadow: 0 0 0 1px #555;
+}
+
+.floating-input input::placeholder {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.floating-input label {
+  position: absolute;
+  top: -8px;
+  left: 20px;
+  background: #090909; /* matches the right panel exactly to hide border line underneath */
+  padding: 0 8px;
+  font-size: 11px;
+  color: #4b5563;
+  font-weight: 600;
+}
+
+/* Subtle dark wall background for the left panel */
+.custom-bg-grid {
+  background-color: #0c0c0c;
+  background-image: 
+    linear-gradient(to right, #1a1a1a 8px, transparent 8px),
+    linear-gradient(to bottom, #1a1a1a 8px, transparent 8px);
+  background-size: 180px 180px;
+}
+
+/* Perfect Continuous Circular Loop Motions */
+@keyframes circleLoopLeft {
+  0% { transform: translate(0px, 0px); }
+  25% { transform: translate(15px, -15px); }
+  50% { transform: translate(30px, 0px); }
+  75% { transform: translate(15px, 15px); }
+  100% { transform: translate(0px, 0px); }
+}
+
+@keyframes circleLoopRight {
+  0% { transform: translate(0px, 0px); }
+  25% { transform: translate(-15px, 15px); }
+  50% { transform: translate(-30px, 0px); }
+  75% { transform: translate(-15px, -15px); }
+  100% { transform: translate(0px, 0px); }
+}
+
+.float-jig-1 { animation: circleLoopLeft 6s linear infinite; }
+.float-jig-2 { animation: circleLoopRight 7s linear infinite; }
+.float-jig-3 { animation: circleLoopLeft 5.5s linear infinite; animation-delay: -2s; }
+.float-jig-4 { animation: circleLoopRight 8s linear infinite; animation-delay: -4s; }
+
